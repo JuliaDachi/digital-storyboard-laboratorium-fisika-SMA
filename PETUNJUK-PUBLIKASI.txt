@@ -1,0 +1,21 @@
+DIGITAL FLIPBOOK LABORATORIUM VIRTUAL FISIKA
+
+Isi paket:
+- index.html: halaman utama untuk memilih LAB 01-03
+- lab1.html, lab2.html, lab3.html: flipbook individual
+- assets/: hasil render setiap halaman PDF asli menjadi gambar berkualitas tinggi
+- generate_qr.py: membuat QR Code individual setelah website dipublikasikan
+
+CARA PUBLIKASI GRATIS (GitHub Pages):
+1. Buat akun atau masuk ke https://github.com/
+2. Buat repository baru, misalnya digital-flipbook-fisika.
+3. Unggah seluruh isi folder ini (index.html, lab1.html, lab2.html, lab3.html, style.css, assets/, dan generate_qr.py).
+4. Di Settings > Pages, pilih Deploy from a branch, branch main, folder /(root), lalu Save.
+5. Tunggu alamat website GitHub Pages aktif.
+6. Jalankan: python generate_qr.py https://USERNAME.github.io/NAMA-REPOSITORY
+7. QR Code individual akan muncul di folder qr-codes.
+
+CATATAN:
+- Efek flipbook mengambil pustaka PageFlip dari CDN, sehingga koneksi internet diperlukan saat membuka flipbook.
+- QR Code final belum dibuat karena alamat publik website belum tersedia. QR Code yang mengarah ke alamat sementara tidak akan dapat dipakai orang lain.
+- File PDF asli tidak diubah; halaman flipbook menggunakan render gambar dari setiap halaman agar tata letak storyboard tetap sama.
